@@ -61,8 +61,8 @@ SELECT name FROM people
 WHERE (gender = 2 AND age BETWEEN 20 AND 29)
    OR (gender = 1 AND age BETWEEN 40 AND 49);
 
--- Q8
-SELECT p.name, p.age
+-- Q8(修正)
+SELECT p.*
 FROM people p
 JOIN departments d ON p.department_id = d.department_id
 WHERE d.name = '営業'
